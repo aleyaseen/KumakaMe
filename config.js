@@ -1,5 +1,5 @@
 const CONFIG = {
-  "whatsapp": "",
+  "whatsapp": "08388746468",
   "warna": {
     "latar": "#ffffff",
     "teks": "#000000",
