@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>KumakaMe. | 今日を、ちょっと特別に。</title>
+<link rel="icon" type="image/png" href="images/logo.png">
+<link rel="apple-touch-icon" href="images/logo.png">
+<meta name="claude:search" content="KumakaMe. is a Japanese-language photography portfolio and booking site with a photo gallery, price list, session estimate form and booking terms.">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat+Alternates:wght@800&family=Noto+Sans+JP:wght@900&family=Jost:wght@300;700&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header><a class="logo" href="#top" aria-label="KumakaMe."><span>Kumaka<i>Me.</i></span><img src="images/logo.png" alt=""></a><nav><span class="langwrap"><span class="tip" id="tip" role="status">tap ini untuk ganti bahasa</span><button class="lang" id="lang" type="button" aria-label="Ganti ke Bahasa Indonesia">日本</button></span><button class="theme" id="theme" type="button" aria-label="Dark mode">☾</button><a href="#works">作品</a><a href="#price">料金</a><a href="#terms">ご利用規約</a><a class="btn" href="#book">撮影を予約</a><button id="menu" type="button" aria-expanded="false" aria-label="Menu">☰</button></nav></header>
+
+<section class="hero" id="top">
+<h1 class="fv-title" aria-label="今日を、ちょっと特別に。"><span class="fv-col" data-pop>今日を、</span><span class="fv-col fv-col--2" data-pop>ちょっと特別に。</span></h1>
+<div class="fv-slider" id="fv-slider"><div class="fv-slides"><img class="fv-slide is-on" src="images/circle.jpg" alt=""><img class="fv-slide" src="images/bench.jpg" alt=""><img class="fv-slide" src="images/grass.jpg" alt=""><img class="fv-slide" src="images/smile.jpg" alt=""><img class="fv-slide" src="images/walk.jpg" alt=""><img class="fv-slide" src="images/shoes.jpg" alt=""></div><svg id="fv-ring" class="fv-ring" aria-hidden="true"><defs><path id="fv-ring-path"/></defs><text><textPath id="fv-ring-text" href="#fv-ring-path"></textPath></text></svg></div>
+<div class="fv-peek" aria-hidden="true"><div class="fv-slides fv-slides--peek"><img class="fv-slide" src="images/circle.jpg" alt=""><img class="fv-slide" src="images/bench.jpg" alt=""><img class="fv-slide" src="images/grass.jpg" alt=""><img class="fv-slide" src="images/smile.jpg" alt=""><img class="fv-slide" src="images/walk.jpg" alt=""><img class="fv-slide is-on" src="images/shoes.jpg" alt=""></div></div>
+</section>
+
+<div class="tape" aria-hidden="true"><div id="tape"></div></div>
+
+<section class="msg"><h2>何気ない放課後も、<br>仲間と笑った一瞬も。<br>あなたの小さなひとときを、<br>写真に残します。</h2></section>
+
+<div class="moods">
+<figure><img src="images/shoes.jpg" alt="芝生に座る青いスニーカー"><figcaption>ひとときは</figcaption></figure>
+<figure><img src="images/leaves.jpg" alt="葉の間から差す太陽"><figcaption>心奪われる</figcaption></figure>
+<figure><img src="images/grass.jpg" alt="芝生で休む人"><figcaption>価値がある</figcaption></figure>
+</div>
+
+<section id="works"><h2>撮影した作品</h2>
+<div class="tabs" id="tabs"></div><div class="grid" id="grid"></div></section>
+<dialog id="box" aria-label="写真の拡大表示"><img alt=""><form method="dialog" style="text-align:center"><button class="btn">閉じる</button></form></dialog>
+
+<section class="price" id="price"><h2>撮影プランと料金</h2>
+<div class="plans">
+<article class="plan"><h3>パーソナル撮影</h3><strong><small>Rp</small> 350K〜</strong>1名様
+<ul><li>撮影時間60分、カメラマン1名</li><li>ポートレート撮影</li><li>自然な表情とポーズ指導</li><li>基本的な色調補正と編集</li><li>セレクトした編集済み写真30枚</li><li>Google Driveで納品</li></ul><a class="btn" href="#book" data-plan="p">このプランで予約</a></article>
+<article class="plan"><h3>グループ撮影</h3><strong><small>Rp</small> 500K〜</strong>2〜5名様
+<ul><li>撮影時間60分、カメラマン1名</li><li>集合写真と個人ポートレート</li><li>自然な表情とポーズ指導</li><li>グループならではの構図づくり</li><li>基本的な色調補正と編集</li><li>セレクトした編集済み写真30枚</li><li>Google Driveで納品</li></ul><a class="btn" href="#book" data-plan="g">このプランで予約</a></article>
+</div>
+<h3>追加オプション</h3>
+<table><tr><td>撮影時間の延長（1時間）</td><td>Rp 200K</td></tr><tr><td>編集写真の追加（10枚）</td><td>Rp 35K</td></tr><tr><td>人数追加（グループ撮影、1名）</td><td>Rp 50K</td></tr><tr><td>即日データ渡し</td><td>Rp 100K</td></tr></table>
+</section>
+
+<section class="book" id="book"><h2>撮影のご予約</h2><p>内容を選ぶと、お見積もりがすぐに分かります。</p>
+<form class="cols" id="form">
+<div class="fields">
+<label>お名前<input name="nama" required autocomplete="name"></label>
+<label>プラン<select name="plan"><option value="p">パーソナル撮影</option><option value="g">グループ撮影</option></select></label>
+<label>人数<input type="number" name="people" min="1" max="50" value="1"></label>
+<label>希望日<input type="date" name="date" required></label>
+<label>延長（時間）<input type="number" name="hours" min="0" max="8" value="0"></label>
+<label>写真の追加（10枚単位）<input type="number" name="packs" min="0" max="20" value="0"></label>
+<label class="wide">撮影場所<input name="place" required></label>
+<label class="wide">ご要望<textarea name="note" rows="3"></textarea></label>
+<label class="wide"><input type="checkbox" name="instant">即日データ渡し（Rp 100K）</label>
+<label class="wide"><input type="checkbox" required>ご利用規約に同意します</label>
+</div>
+<div class="sum" aria-live="polite">お見積もり<output id="total"></output><p>予約金（50%）<b id="dp"></b><br>撮影当日のお支払い <b id="rest"></b></p><p>交通費・入場料・駐車場代・会場費は含まれません。</p>
+<button class="btn" id="send">予約内容を作成</button>
+<div id="result" hidden><textarea id="text" rows="9" readonly aria-label="予約メッセージ"></textarea><button type="button" class="btn" id="copy">メッセージをコピー</button><a class="btn" id="wa" target="_blank" rel="noopener" hidden>WhatsAppで送る</a></div></div>
+</form></section>
+
+<section class="terms" id="terms"><h2>ご利用規約</h2>
+<div class="rules">
+<div><h3>ご予約とお支払い</h3><ul><li>ご予約には50%の予約金が必要です。</li><li>残金は撮影当日にお支払いください。</li><li>日程変更は24時間前までにご連絡ください。</li><li>予約金のお支払い後、予約確定となります。</li></ul></div>
+<div><h3>写真の納品</h3><ul><li>納品の目安は3〜5営業日です。</li><li>Google Driveでお届けします。</li><li>編集済み写真は高解像度JPEGです。</li><li>RAWデータは含まれません。</li></ul></div>
+<div><h3>撮影場所と交通費</h3><ul><li>撮影場所は相談のうえ決定します。</li><li>場所により交通費がかかる場合があります。</li><li>入場料・駐車場代・会場費は別途となります。</li></ul></div>
+</div>
+<div class="end"><img src="images/field_2.jpg" alt="花畑に立つ人と青空"><div><p class="logo">Kumaka<i>Me.</i></p><p>あなたの小さなひとときに、立ち会わせてくれてありがとう。<br>レンズ越しに、また会いましょう。</p></div><footer>KUMAKAME © 2026</footer></div>
+</section>
+
+<script src="config.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,249 @@
+@font-face{font-family:"Axiforma";font-weight:600;font-display:swap;src:url("fonts/Axiforma-SemiBold.ttf") format("truetype")}
+@font-face{font-family:"Axiforma";font-weight:400;font-display:swap;src:url("fonts/Axiforma-Regular.ttf") format("truetype")}
+@font-face{font-family:"Axiforma";font-weight:300;font-display:swap;src:url("fonts/Axiforma-Light.ttf") format("truetype")}
+@font-face{font-family:"Axiforma";font-weight:500;font-display:swap;src:url("fonts/Axiforma-Medium.ttf") format("truetype")}
+@font-face{font-family:"Axiforma";font-weight:700;font-display:swap;src:url("fonts/Axiforma-Bold.ttf") format("truetype")}
+@font-face{font-family:"Axiforma";font-weight:900;font-display:swap;src:url("fonts/Axiforma-Black.ttf") format("truetype")}
+:root{--paper:#fff;--ink:#000;--gray:#898989;--town:#f2f2f2;--blue:#000;--lime:#000;--ease:cubic-bezier(.22,1,.36,1);--font-jp:"Axiforma","Noto Sans JP",sans-serif;--font-en:"Axiforma","Montserrat Alternates",var(--font-jp);color-scheme:light}
+*{box-sizing:border-box;margin:0;padding:0}[hidden]{display:none!important}
+:root{padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+html{scroll-behavior:smooth;scroll-padding-top:calc(70px + env(safe-area-inset-top,0px))}
+body{background:var(--paper);color:var(--ink);font:500 15px/1.9 "Axiforma","Zen Kaku Gothic New",sans-serif;overflow-x:hidden}
+img{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+h2{font-size:clamp(30px,4.6vw,62px);font-weight:900;line-height:1.35}
+.logo{font:700 24px "Axiforma",Jost,"Century Gothic",sans-serif}.logo i{font-style:normal;font-weight:300}
+header{position:fixed;top:0;left:0;right:0;z-index:20;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:calc(12px + env(safe-area-inset-top,0px)) 5vw 12px;background:var(--paper)}
+nav{display:flex;gap:28px;font-weight:700;align-items:center}
+.btn{display:inline-block;border:0;border-radius:99px;background:var(--ink);color:var(--paper);font:700 14px "Axiforma","Zen Kaku Gothic New",sans-serif;padding:11px 24px;cursor:pointer}
+.tape{overflow:hidden;white-space:nowrap;background:var(--town);color:var(--ink);padding:12px 0;font:300 18px "Axiforma",Jost,sans-serif}
+.tape div{display:inline-block;animation:run 30s linear infinite}@keyframes run{to{transform:translateX(-50%)}}
+section{padding:110px 5vw}
+.msg{text-align:center}.msg h2{font-size:clamp(20px,3vw,38px);line-height:2.3}
+.moods{display:grid}.moods figure{position:relative;height:56vh}.moods figcaption{position:absolute;inset:0;display:grid;place-items:center;color:#fff;font-size:clamp(22px,3vw,36px);font-weight:700;letter-spacing:.3em;text-shadow:0 2px 16px #000a}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:28px 0}
+.tabs button{border:2px solid var(--ink);background:none;color:var(--ink)}.tabs button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+.grid{columns:3 260px;column-gap:16px}
+.shot{display:block;width:100%;margin-bottom:16px;border:0;background:none;color:var(--ink);break-inside:avoid;text-align:left;font:700 14px/2.4 "Axiforma","Zen Kaku Gothic New",sans-serif;cursor:zoom-in}
+.shot img{height:auto;border-radius:10px;transition:filter .3s}.shot:hover img{filter:saturate(1.3) brightness(1.06)}
+dialog{margin:auto;border:0;background:none;max-width:94vw}dialog::backdrop{background:#000e}dialog img{width:auto;max-width:94vw;height:auto;max-height:86vh}
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;margin:44px 0;max-width:900px}
+.plan{padding:32px;border-radius:24px;background:var(--town)}
+.plan h3{font-size:24px}.plan strong{display:block;font:700 64px/1.3 "Axiforma",Jost,sans-serif;color:var(--ink)}.plan strong small{font-size:20px}
+.plan ul{margin:18px 0 26px 1.2em}table{border-collapse:collapse;width:100%;max-width:560px}td{padding:10px 0;border-bottom:1px solid #89898955}td+td{text-align:right;font:700 16px "Axiforma",Jost,sans-serif;white-space:nowrap}
+.book{background:var(--town)}
+.cols{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:40px;margin-top:40px;align-items:start}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+label{display:block;font-weight:700}.wide{grid-column:1/-1}
+input,select,textarea{width:100%;margin-top:6px;padding:12px;border-radius:10px;border:1px solid #8886;background:var(--paper);color:var(--ink);font:500 16px "Axiforma","Zen Kaku Gothic New",sans-serif}
+input[type=checkbox]{width:auto;margin-right:10px}
+.sum{position:sticky;top:calc(90px + env(safe-area-inset-top,0px));background:var(--lime);color:var(--ink);border-radius:24px;padding:30px}
+.sum output{display:block;font:700 46px/1.4 "Axiforma",Jost,sans-serif;color:var(--ink)}
+.sum .btn{width:100%;margin-top:18px;text-align:center}
+.terms{position:relative;padding-bottom:0}
+.rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:40px;margin-top:40px}
+.rules h3{font-size:22px;border-bottom:2px solid var(--lime);margin-bottom:14px;padding-bottom:8px}.rules ul{list-style:none}.rules li{margin-bottom:8px}
+.end{margin:60px -5vw 0;height:80vh;position:relative;text-align:center}
+.end img{object-position:bottom;-webkit-mask:linear-gradient(transparent,#000 40%);mask:linear-gradient(transparent,#000 40%)}
+.end div{position:absolute;top:8%;left:0;right:0;padding:0 5vw}.end .logo{font-size:clamp(46px,9vw,110px)}
+footer{text-align:center;padding:28px;font:300 14px "Axiforma",Jost,sans-serif}
+/* ===== ヒーロー ===== */
+.hero {
+  position: relative;
+  height: calc(21vh + min(42.6vw, 68vh) + 8vh);
+  min-height: 520px;
+  overflow: hidden;
+}
+.fv-title {
+  position: absolute;
+  left: 11.9vw;
+  top: 20vh;
+  display: flex;
+  flex-direction: row-reverse;
+  gap: 1.1vw;
+  font-family: "Zen Kaku Gothic New", var(--font-jp);
+  font-weight: 700;
+  font-size: min(3.7vw, 6.6vh);
+  line-height: 1.3;
+  letter-spacing: 0.12em;
+  color: #222;
+}
+.fv-col { writing-mode: vertical-rl; white-space: nowrap; }
+.fv-col--2 { padding-top: 2.6em; }
+.fv-col .ch { display: inline-block; position: relative; }
+.js .fv-col .ch { opacity: 0; }
+.js .fv-col .ch.on { animation: popup 0.6s var(--ease) both; }
+@keyframes popup {
+  0% { transform: translateY(30px) scale(0.8); opacity: 0; }
+  80%, 100% { opacity: 1; }
+  100% { transform: none; }
+}
+
+.fv-slider {
+  position: absolute;
+  left: 31.5vw;
+  right: 0;
+  top: 21vh;
+  height: min(42.6vw, 68vh);
+}
+.fv-slides { position: absolute; inset: 0; overflow: hidden; border-radius: 1000px 0 0 1000px; background: var(--town); }
+.fv-slide {
+  position: absolute;
+  inset: 0;
+  width: 100%; height: 100%;
+  object-fit: cover;
+  object-position: 50% 45%;
+  opacity: 0;
+  transform: scale(1.06);
+  transition: opacity 1.4s ease, transform 6s linear;
+}
+.fv-slide.is-on { opacity: 1; transform: scale(1); }
+.fv-slide--bottom { object-position: 50% 100%; transform-origin: 50% 100%; }
+.fv-ring {
+  position: absolute;
+  left: -28px; top: -28px;
+  width: calc(100% + 28px);
+  height: calc(100% + 56px);
+  overflow: visible;
+  pointer-events: none;
+}
+.fv-ring text {
+  font-family: var(--font-en);
+  font-weight: 800;
+  font-size: max(8px, 0.62vw);
+  letter-spacing: 0.08em;
+  fill: #222;
+}
+.fv-ring .dim { fill: #000000; }
+.fv-peek {
+  position: absolute;
+  left: -62.2vw;
+  width: 68.5vw;
+  top: 21vh;
+  height: min(42.6vw, 68vh);
+}
+.fv-peek .fv-slides { border-radius: 0 999px 999px 0; }
+
+/* 登場：画像は右から、のぞき画像は左からすべり込む */
+.js .fv-slider { opacity: 0; transform: translateX(200px); transition: opacity 1s, transform 1s var(--ease); }
+.js .fv-peek { opacity: 0; transform: translateX(-200px); transition: opacity 1s, transform 1s var(--ease); }
+.js.loaded .fv-slider, .js.loaded .fv-peek { opacity: 1; transform: none; }
+
+.hero-en {
+  font-family: var(--font-en);
+  font-weight: 800;
+  font-size: max(20px, 2.5vw);
+  letter-spacing: 0;
+  line-height: 1;
+}
+
+.hero{padding:0}
+/* foto hero di sisi kiri */
+.fv-title{left:auto;right:11.9vw}
+.fv-slider{left:0;right:31.5vw}
+.fv-slider .fv-slides{border-radius:0 1000px 1000px 0}
+.fv-ring{left:0}
+.fv-peek{left:auto;right:-62.2vw}
+.fv-peek .fv-slides{border-radius:999px 0 0 999px}
+.js .fv-slider{transform:translateX(-200px)}
+.js .fv-peek{transform:translateX(200px)}
+.js.loaded .fv-slider,.js.loaded .fv-peek{transform:none}
+@media (max-width:767px){
+  .hero { height: auto; min-height: 0; display: flex; flex-direction: column; padding: 96px 0 64px; }
+  .fv-title { position: static; flex-direction: column; gap: 0.35em; margin-left: 8vw; font-size: 7.2vw; line-height: 1.5; }
+  .fv-col { writing-mode: horizontal-tb; }
+  .fv-col--2 { padding-top: 0; }
+  .fv-slider { position: relative; left: auto; right: auto; top: auto; margin: 46px 0 0 12vw; height: 64vw; }
+  .fv-peek { display: none; }
+  .fv-ring { left: -14px; top: -14px; width: calc(100% + 14px); height: calc(100% + 28px); }
+  .fv-ring text { font-size: 7px; }
+.fv-slider{left:auto;right:auto;margin:46px 12vw 0 0}
+.fv-ring{left:0}
+}
+@media(max-width:760px){nav a:not(.btn){display:none}section{padding:80px 6vw}.cols,.fields{grid-template-columns:minmax(0,1fr)}.sum{position:static}.end{margin-inline:-6vw}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+.lang{min-width:44px;height:36px;padding:0 12px;border:1.5px solid var(--ink);border-radius:99px;background:none;color:var(--ink);font:700 12px var(--font-jp);cursor:pointer}
+@media(max-width:960px){nav a:not(.btn){display:none}}
+@media(max-width:420px){header{padding-inline:4vw}header .logo{font-size:19px}nav{gap:8px}nav .btn{padding:8px 12px;font-size:12px}}
+::selection{background:#000;color:#fff;text-shadow:none}
+.shot img{clip-path:inset(0 round 10px);transition:transform .4s ease,clip-path .4s ease,filter .3s}
+.shot:hover img,.shot:focus-visible img{transform:scale(1.05);clip-path:inset(2.38% round 10px)}
+#menu{display:none;border:0;background:none;color:var(--ink);font-size:22px;width:40px;height:40px;cursor:pointer}
+@media(max-width:960px){#menu{display:block}header.open nav a:not(.btn){display:block;position:absolute;top:100%;left:0;right:0;padding:14px 5vw;background:var(--paper);border-top:1px solid var(--town)}
+header.open nav a:nth-of-type(2){transform:translateY(100%)}header.open nav a:nth-of-type(3){transform:translateY(200%)}}
+@media(max-width:420px){header{padding-inline:4vw}header .logo{font-size:18px}nav{gap:6px}#menu{width:32px}.lang{min-width:38px;padding:0 8px}}
+@media(max-width:340px){header .logo{font-size:16px}nav .btn{padding:7px 9px;font-size:11px}}
+@media(prefers-reduced-motion:reduce){.js .fv-col .ch{opacity:1}}
+
+/* hitam putih */
+.tape{background:#000;color:#fff}
+.sum{background:#000;color:#fff}.sum output{color:#fff}.sum .btn{background:#fff;color:#000}.sum textarea{background:#fff;color:#000}
+.sum ::selection,.tape ::selection{background:#fff;color:#000}
+/* galeri rapi: baris rata */
+.grid{columns:auto;display:flex;flex-wrap:wrap;gap:20px 14px}
+.grid::after{content:"";flex:1000 0 0}
+.shot{margin:0;width:auto;min-width:0;flex:1.3 1 338px}
+.shot img{width:100%;height:auto}
+@media(max-width:600px){.shot{flex-basis:100%!important}}
+.end footer{position:absolute;left:0;right:0;bottom:0;color:#fff;font-weight:700;text-shadow:0 1px 8px #000;padding-bottom:calc(24px + env(safe-area-inset-bottom,0px))}
+
+/* warna dari config.js */
+.tape,.sum{background:var(--accent,#000);color:var(--on-accent,#fff)}
+.sum output{color:inherit}
+::selection{background:var(--accent,#000);color:var(--on-accent,#fff)}
+.sum ::selection,.tape ::selection{background:var(--on-accent,#fff);color:var(--accent,#000)}
+
+/* sudut foto showcase siku */
+.shot img{border-radius:0;clip-path:inset(0)}
+.shot:hover img,.shot:focus-visible img{clip-path:inset(2.38%)}
+/* judul hero tidak tertutup pita teks */
+@media(min-width:768px){
+.fv-title{top:16vh;font-size:min(4vw,6.6vh);letter-spacing:.06em}
+html[lang=id] .fv-title,html[lang=su] .fv-title{font-size:min(3.6vw,5vh);letter-spacing:.02em}
+html[lang=id] .fv-col--2,html[lang=su] .fv-col--2{padding-top:1.4em}
+}
+/* judul foto di dalam gambar, kiri bawah, putih transparan */
+.shot{position:relative}
+.shot span{position:absolute;z-index:1;left:calc(2.4% + 10px);right:10px;bottom:10px;color:#ffffffe0;font-size:16px;line-height:1.4;text-shadow:none;pointer-events:none}
+.shot:hover span,.shot:focus-visible span{bottom:calc(10px + 2%)}
+@media(max-width:600px){.shot span{font-size:13px;bottom:8px}}
+/* judul foto: Regular */
+.shot span{font-weight:400}
+/* pop-up tombol bahasa */
+.langwrap{position:relative;display:inline-flex}
+.tip{position:absolute;right:calc(100% + 10px);top:50%;background:var(--ink,#000);color:var(--paper,#fff);font-size:12px;font-weight:500;line-height:1;white-space:nowrap;padding:10px 14px;border-radius:99px;pointer-events:none;opacity:0;visibility:hidden;transform:translate(24px,-50%) scale(.4);transform-origin:right center;transition:opacity .35s,transform .5s cubic-bezier(.34,1.56,.64,1),visibility .5s}
+.tip::after{content:"";position:absolute;right:-4px;top:50%;width:8px;height:8px;background:inherit;transform:translateY(-50%) rotate(45deg)}
+.tip.show{opacity:1;visibility:visible;transform:translate(0,-50%) scale(1)}
+/* teks di foto sebelum showcase */
+.moods figcaption{font-size:clamp(14px,1.6vw,20px)}
+@media(max-width:420px){.tip{white-space:normal;width:112px;right:calc(100% + 8px);padding:7px 8px;border-radius:12px;font-size:11px;line-height:1.3;text-align:center}}
+/* hover logo: ganti ke logo mē. */
+a.logo{position:relative;display:inline-block}
+a.logo span{display:inline-block;transition:opacity .3s,transform .4s}
+a.logo img{position:absolute;left:0;top:50%;width:40px;height:40px;object-fit:contain;opacity:0;transform:translateY(-50%) scale(.5) rotate(-25deg);transition:opacity .3s,transform .5s cubic-bezier(.34,1.56,.64,1);pointer-events:none}
+a.logo:hover span,a.logo:focus-visible span{opacity:0;transform:translateX(12px)}
+a.logo:hover img,a.logo:focus-visible img{opacity:1;transform:translateY(-50%) scale(1) rotate(0)}
+/* tombol tema & dark mode */
+.theme{width:36px;height:36px;flex:none;border:1.5px solid var(--ink);border-radius:99px;background:none;color:var(--ink);font-size:17px;line-height:1;cursor:pointer}
+:root[data-theme=dark]{color-scheme:dark}
+[data-theme=dark] .fv-col{color:var(--ink)}
+[data-theme=dark] .fv-ring text{fill:var(--ink)}
+[data-theme=dark] .fv-ring .dim{fill:#777}
+[data-theme=dark] a.logo img{filter:invert(1)}
+[data-theme=dark] .sum .btn{background:var(--paper);color:var(--ink)}
+[data-theme=dark] .sum textarea{background:var(--paper);color:var(--ink)}
+@media(max-width:420px){.theme{width:30px;height:32px;font-size:14px}}
+.lang,nav .btn{white-space:nowrap}
+@media(max-width:360px){header{padding-inline:3vw}header .logo{font-size:15px}nav{gap:4px}header nav .btn{padding:7px 8px;font-size:10px}header .lang{min-width:32px;padding:0 6px;font-size:10px}header .theme{width:28px;height:30px}header #menu{width:26px}}
+/* logo kecil di teks berjalan */
+.tape img{display:inline-block;width:22px;height:22px;object-fit:contain;vertical-align:-5px;margin:0 18px;filter:invert(1)}
+[data-theme=dark] .tape img{filter:none}
+/* judul foto: di tengah, SemiBold */
+.shot span,.shot:hover span,.shot:focus-visible span{left:0;right:0;top:50%;bottom:auto;transform:translateY(-50%);padding:0 10px;text-align:center;font-weight:600}
+/* judul hanya muncul saat hover, foto digelapkan */
+.shot img{filter:brightness(1)}
+.shot:hover img,.shot:focus-visible img{filter:brightness(.45)}
+.shot span{opacity:0;transition:opacity .35s ease}
+.shot:hover span,.shot:focus-visible span{opacity:1}
+.msg h2{max-width:980px;margin-inline:auto}
